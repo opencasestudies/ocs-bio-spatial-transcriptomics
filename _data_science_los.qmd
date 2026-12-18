@@ -6,6 +6,11 @@ Enumerate the Data Science or Bioinformatic specific learning objectives here.
 For an example, see this previous Open Case Study: https://www.opencasestudies.org/ocs-bp-co2-emissions/#Learning_Objectives
 -->
 
-1. {FILL IN}
-1. {FILL IN}
-1. {FILL IN}
+1. Describe and utilize looping while performing repetitive tasks.
+1. Describe and utilize functions while performing repetitive tasks.
+1. Recognize the benefit of consistent, predictable file naming schemes or patterns.
+1. Identify steps necessary to prepare a dataset for import to `spatialGE`.
+1. Explore an `STlist` object from `spatialGE`.
+1. Modify an `STlist` object from `spatialGE`.
+1. Create a quilt plot with spatial transcriptomics data.
+1. Perform PCA and produce a PCA plot with spatial transcriptomics data to evaluate batch effects.
