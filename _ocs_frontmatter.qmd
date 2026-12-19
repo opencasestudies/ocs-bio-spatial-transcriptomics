@@ -13,6 +13,8 @@ as well as any system or server requirements to work with the data
 
 <!-- this is how we add a tabset section that is not yellow -->
 
+\
+
 ::: {.panel-tabset .white .frontmatter-tabs}
 
 #### Disclaimer
@@ -66,7 +68,7 @@ See the following example from a previous case study (prior to Motivation sectio
 GitHub repository
 ::::
 ::::{.inner_block}
-To access the GitHub repository for this case study see here: {LINK}
+To access the GitHub repository for this case study see here: [https://github.com/opencasestudies/ocs-bio-spatial-transcriptomics/](https://github.com/opencasestudies/ocs-bio-spatial-transcriptomics/)
 ::::
 :::
 
@@ -81,11 +83,14 @@ If the data isn't in the main github repository, be sure to describe and link to
 Keywords
 ::::
 ::::{.inner_block}
-* **Keyword 1**: Brief description
-* **Keyword 2**: Short definition
-* **Keyword 3**: Quick note 
-* ...
-* **Keyword n**: Small background
+* **Spatial transcriptomics**
+* **Xenium**
+* **Gene expression**
+* **Schizophrenia**
+* **Post-mortem tissue**
+* **Normalization**
+* **Quilt plots**
+* **Data preparation**
 
 <!-- Note that keywords should be the types of words that you'd use for a conference abstract or grant submission; focus on the emerging tech or best practice that is being covered as well as the specific part of the task/analysis/visualization that is being shown. Just a quick way to overview what skills/topics are part of the case study -->
 
@@ -100,19 +105,20 @@ Case study reviewers
 ::::
 ::::{.inner_block}
 
-* [Reviewer 1] provided their expert review throughout the development of this case study for the __ topic.
-* [Reviewer 2] provided their expert review in the planning, analysis, and narrative phases of development of this case study for the __ topic.
-* Ethicist [Jodyn Platt] provided their expert review of the ethical considerations of the case study.
-* [Reviewer q] provided their expert review on the educational strategies used throughout this case study.
+* [Oscar Ospina] and [Brooke Fridley] provided their expert review in the planning, analysis, and narrative phases of development of this case study for spatial transcriptomics technologies and data, as well as the use of `spatialGE`.
+* [Boyi Guo] provided their expert review in the planning, analysis, and narrative phases of development of this case study for the biological concepts.
+* Ethicist [Jodyn Platt] provided their expert review of the ethical considerations and limitations of the case study.
+* [Shannon Ellis] provided their expert review on the data science educational strategies used throughout this case study.
 
 <!--
 Author information
 -->
 
-[Reviewer 1]: some_url.html
-[Reviewer 2]: some_other_url.html
+[Oscar Ospina]: https://www.linkedin.com/in/oscareospina/
+[Brooke Fridley]: https://www.childrensmercy.org/childrens-mercy-research-institute/research-areas/labs-and-research-teams/fridley-lab/
+[Boyi Guo]: https://boyi-guo.com/
 [Jodyn Platt]: https://sph.umich.edu/faculty-profiles/platt-jodyn.html 
-[Reviewer q]: final_url.html
+[Shannon Ellis]: https://shannon-ellis.com/about/
 
 ::::
 :::
@@ -228,9 +234,9 @@ Additional guidance to check or validate the AI response will be provided here.
 ::::
 
 </details>
-
+<!--
 While these case studies follow similar formats and include the same sections and components, they each have some unique elements. 
-
+-->
 <!--
 Describe what is unique about this case study, or remove this paragraph!*
 -->
