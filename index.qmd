@@ -1,5 +1,6 @@
 ---
 title: "**Biomedical Open Case Studies: Assessing Quality, Normalization, and Expression Patterns in Spatially-Informed Gene Expression Data**"
+lightbox: true
 bibliography: 
   main: resources/references.bib
   motivational: resources/motivational_refs.bib
@@ -23,9 +24,25 @@ include-sections:
   Examples in the documentation range from including images and videos to including margin notes, annotating code, and linking within a document.
 -->
 
+<!-- 
+The following css code enables the tabset sections to have light yellow by default and white if we use .white when we initiate it. The disclaimer tabset section in the frontmatter shows how to change the background to white. Note that this needs to be done here in the index qmd files, not the css file, as quarto overrides it otherwise. So please do not remove the css code below. 
+-->
+
+```{css, echo = FALSE}
+.panel-tabset .tab-content{
+  background-color: lightyellow;
+```
+
+```{css, echo = FALSE}
+.panel-tabset.white .tab-content{
+  background-color: white;
+```
+
 {{< include _main_image.qmd >}}
 
 {{< include _ocs_frontmatter.qmd >}}
+
+\
 
 {{< include _motivation.qmd >}}
 
@@ -103,7 +120,8 @@ include-sections:
 ***
 
 ```{r}
-devtools::session_info()
+options(width = 120)
+sessioninfo::session_info()
 ```
 
 {{< include _acknowledgements.qmd >}}
