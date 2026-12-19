@@ -9,6 +9,6 @@ Previous Open Case Studies do not have an example of this.
 1. Differentiate between single-cell and spatial transcriptomics technologies and use cases or downstream analyses. 
 1. Describe the data that is generated from image-based spatial transcriptomics technology.
 1. Compare and contrast sequencing-based and image-based spatial transcriptomics technologies.
-1. Sketch the steps involved in the quality control and normalization of spatial transcritpomic data prior to downstream analyses.
+1. Sketch the steps involved in the quality control and normalization of spatial transcriptomics data prior to downstream analyses.
 1. Summarize different ways to visualize gene expression patterns using spatial transcriptomics data.
 1. Interpret the message of a quilt plot.
