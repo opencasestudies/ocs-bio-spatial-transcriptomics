@@ -4,7 +4,7 @@ bibliography:
   main: resources/references.bib
   motivational: resources/motivational_refs.bib
 include-sections:
-  stat-los: false
+  stat-los: true
   lo-map: false
   data-import: true
   data-exploration: true

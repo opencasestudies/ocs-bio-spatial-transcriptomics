@@ -9,9 +9,7 @@ Statistical LOs were provided in the original open case studies but they may be 
 Biological LOS were not provided in the original open case studies and should be included in all Bio-OCS case studies.
 -->
 
-In this case study, we will explore {}.
-
-This case study will particularly focus on {}.
+In this case study, we will use the tool [`spatialGE`](https://fridleylab.github.io/spatialGE/) to explore image-based spatial transcriptomic data from @Kwon_etal_2026. 
 
 The skills, methods, and concepts that students will be familiar with by the end of this case study are:
 

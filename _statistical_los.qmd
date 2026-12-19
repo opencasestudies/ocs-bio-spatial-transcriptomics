@@ -6,6 +6,9 @@ Can have more or less than 3 or be omitted completely dependent on the open case
 For an example, see this previous Open Case Study: https://www.opencasestudies.org/ocs-bp-co2-emissions/#Learning_Objectives
 -->
 
-1. {Fill In}
-1. {Fill In}
-1. {Fill In}
+1. Recognize the importance of setting a random seed for stochastic methods.
+1. Describe considerations for demographic matching of study samples.
+1. Discuss different normalization methods for spatial transcriptomics data.
+1. Distinguish between a median and an average (or mean).
+1. Illustrate what a "pseudobulk" is.
+1. Explain what a PCA plot means or shows within context.
