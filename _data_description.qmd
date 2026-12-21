@@ -32,6 +32,8 @@ The Xenium spatial transcriptomics data represents cellular mRNA counts for pane
 
 :::
 
+\
+
 <details><summary>The panel genes</summary>
 
 The panel targets 300 genes using probes designed specifically to target transcripts of these genes:
@@ -60,6 +62,8 @@ Specific data files that we will work with in this case study include files for 
 :::{.emphasis_block}
 We will be fetching the Xenium generated data (spatial coordinates and mRNA counts) from GEO in the [Data Import](https://www.opencasestudies.org/ocs-bio-spatial-transcriptomics/#data-import) section of the case study. The project's GEO accession number for all of the Xenium data is `GSE307404`. However, each sample has its own specific GEO accession number, which we will use to fetch the data for our reduced number of samples rather than fetching data for all 24 samples.
 :::
+
+\
 
 <details><summary>Previewing available files</summary>
 

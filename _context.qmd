@@ -80,7 +80,7 @@ Rather than, or in addition to, generating ST data, you may be interested in fin
 * CROST: a Comprehensive Repository of Spatial Transcriptomics [@Wang_etal_2024]
 * Company specific data repositories
 
-:::{.panel-tabset}
+:::{.panel-tabset .white}
 
 #### GEO 
 
@@ -133,8 +133,6 @@ There are a variety of tools available to analyze spatial transcriptomics data. 
 ottrpal::include_slide("https://docs.google.com/presentation/d/1jRNbuvQSjI4cZKAOStDUFAgAoFFBp8zIICCiG-1RZLk/edit?slide=id.h5d1240d022ec01ab_0_104#slide=id.h5d1240d022ec01ab_0_104")
 ```
 
-:::{.emphasis_block}
-
 <details><summary>Full service tools list</summary>
 
 **R packages/command line tools -- Analysis Suites**:
@@ -171,8 +169,6 @@ For a more comprehensive list, consider the [OSTA Infrastructure chapter.](https
 There are many more tools that perform specific tasks for ST data analysis. 
 
 </details>
-
-:::
 
 :::{.ai_box}
 ::::{.ai_box_header}

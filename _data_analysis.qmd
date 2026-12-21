@@ -74,19 +74,22 @@ for (sample_name in names(scz_spatial_tr@spatial_meta)){
   scz_spatial@spatial_meta[[sample_name]] <- left_join(scz_spatial@spatial_meta[[sample_name]], 
                                                 cluster_assignments %>% 
                                                   filter(SampleName == sample_name) %>% 
-                                                  select(libname, annot)
+                                                  select(libname, annot),
+                                                by = "libname"
                                                 )
 
   scz_spatial_sct@spatial_meta[[sample_name]] <- left_join(scz_spatial_sct@spatial_meta[[sample_name]], 
                                                 cluster_assignments %>% 
                                                   filter(SampleName == sample_name) %>% 
-                                                  select(libname, annot)
+                                                  select(libname, annot),
+                                                  by = "libname"
                                                 )
 
   scz_spatial_tr@spatial_meta[[sample_name]] <- left_join(scz_spatial_tr@spatial_meta[[sample_name]], 
                                                 cluster_assignments %>% 
                                                   filter(SampleName == sample_name) %>% 
-                                                  select(libname, annot)
+                                                  select(libname, annot),
+                                                  by = "libname"
                                                 )
   
 }
@@ -102,7 +105,7 @@ Using this approach, you can add an outside annotation to your `STlist` objects 
 
 Now that we've added an annotation for our cells, we can create quilt plots that use this categorical annotation. We can combine these plots with our original quilt plots showing gene expression to see how a gene's expression is distributed throughout the sample, and how it might line up with certain cell types.
 
-:::{.panel-tabset}
+:::{.panel-tabset .white}
 
 #### MBP
 
@@ -193,11 +196,11 @@ use_combined_data <- function(mat, gene_name, use = "violin", samples = c("Br113
 
 ```
 
-:::{.panel-tabset}
+:::{.panel-tabset .white}
 
 #### Log transformation
  
-:::{.panel-tabset}
+:::{.panel-tabset .white}
 
 ##### MBP
 
@@ -229,7 +232,7 @@ use_combined_data(scz_spatial, use = "summary", gene_name = "PVALB")
 
 #### SCTransform
 
-:::{.panel-tabset}
+:::{.panel-tabset .white}
 
 ##### MBP
 
@@ -261,7 +264,7 @@ use_combined_data(scz_spatial_sct, use = "summary", gene_name = "PVALB")
 
 #### Cell area normalization
 
-:::{.panel-tabset}
+:::{.panel-tabset .white}
 
 ##### MBP
 
