@@ -16,6 +16,7 @@ BDNF
 Bioconductor's
 Bioinformatics
 biomarkers
+BioOCS
 bioRxiv
 Boyi
 Brodmann
@@ -40,11 +41,13 @@ colwidths
 CORT
 CosMx
 CPRRD
+CRediT
 CRH
 CROST
 cryosectioning
 css
 CTRL
+curation
 customization
 cwrigh
 CX
@@ -183,6 +186,7 @@ psychoeducation
 PTN
 purrr
 PVALB
+px
 quarto
 qmd
 qs
@@ -205,6 +209,7 @@ scDesign
 SCTransform
 SCZ
 SERPINA
+sessioninfo
 silico
 situ
 Situ

@@ -211,7 +211,7 @@ We can use either the `rhdf5::h5dump()` function or the `rhdf5::h5ls()` function
 
 For example:
 
-:::{.panel-tabset}
+:::{.panel-tabset .white}
 
 #### `h5dump`
 
