@@ -128,7 +128,7 @@ scz_spatial <- spatialGE::filter_data(scz_spatial,
 
 What do the summary statistics and distributions look like now?
 
-::: {.panel-tabset}
+::: {.panel-tabset .white}
 
 ### Table
 
@@ -152,14 +152,11 @@ distribution_plots(scz_spatial, plot_type='violin', plot_meta='total_genes')
 
 :::
 
-
-:::{.emphasis_block}
 <details><summary>How do you report which cell barcodes were filtered?</summary>
 
 We may need to report what cell IDs are filtered out. We can create a list of cell IDs by comparing the cell IDs that are still in our `spatialGE` object's `spatial_meta` slot with those that were originally in pre-filtered object's `spatial_meta` slot. We specifically, would want the cell IDs that were in the original but aren't in there anymore. The `set_diff()` function is useful for this task. Consider using it to create a list of cell IDs that were filtered out for each sample.
 
 </details>
-:::
 
 ## Normalizing
 
@@ -245,7 +242,7 @@ The cell area normalization procedure requires that:
 
 This approach is used in the [OSTA book chapter for Xenium workflows](https://lmweber.org/OSTA/pages/img-workflow-xenium.html#processing) and adapts code from the [`scrapper` package](https://github.com/libscran/scrapper). 
 
-Beyond performing and storing our cell area normalization, we'll also want to add the same further modifications to the `STlist` that `spatialGE` typically does. You might wonder -- if` those steps are not necessary for the normalization process, why are we doing them? We're going to do them because other functions from `spatialGE` may expect that information to be there. A strength of the `spatialGE` package and its web application is that later functions expect quality control and normalization steps were performed. So something that the transformation function does, we'll want to do so that later steps aren't expecting it and can't find it.
+Beyond performing and storing our cell area normalization, we'll also want to add the same further modifications to the `STlist` that `spatialGE` typically does. You might wonder -- if those steps are not necessary for the normalization process, why are we doing them? We're going to do them because other functions from `spatialGE` may expect that information to be there. A strength of the `spatialGE` package and its web application is that later functions expect quality control and normalization steps were performed. So something that the transformation function does, we'll want to do so that later steps aren't expecting it and can't find it.
 
 ```{r}
 
@@ -292,7 +289,7 @@ This code creates a function that will accept a matrix and compute the sum down 
 
 We will call this function with `purrr::map2()` because this function allows us to loop through two inputs (`scz_spatial@counts` -- count matrices for each sample and `names(scz_spatial@counts)` -- a vector of sample names), returning 6 plots that we can combine using `patchwork::wrap_plots()` and add a title with `patchwork::plot_annotation()`.
 
-:::{.panel-tabset}
+:::{.panel-tabset .white}
 
 #### Raw counts
 
@@ -332,7 +329,7 @@ transformed_sct_plots <- distribution_plots(scz_spatial_sct, genes = c("CX3CR1",
 transformed_tr_plots <- distribution_plots(scz_spatial_tr, genes = c("CX3CR1", "FKBP5", "PVALB", "MBP"), data_type = "tr")
 ```
 
-:::{.panel-tabset}
+:::{.panel-tabset .white}
 
 #### MBP
 

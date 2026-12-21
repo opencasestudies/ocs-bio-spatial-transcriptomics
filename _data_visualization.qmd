@@ -30,7 +30,7 @@ Genes visualized within this section exhibit expression diffusely distributed th
 
 [Supplementary Table 4 from @Kwon_etal_2026](https://www.biorxiv.org/content/biorxiv/early/2026/02/17/2026.02.16.706214/DC5/embed/media-5.xlsx?download=true) list differentially expressed genes. The gene with the most negative log fold change in that table is CX3CR1. Specifically, we expect to observe that the gene is down-regulated in cases of SCZ compared to CTRL. 
 
-::: {.panel-tabset}
+::: {.panel-tabset .white}
 
 #### Set of samples 1
 
@@ -108,7 +108,7 @@ CX3C chemokine receptor 1
 
 FKBP5 is annotated in Figure 2a (a Volcano Plot) of @Kwon_etal_2026 as a differentially expressed gene. Specifically, we expect to observe that the gene is up-regulated in cases of SCZ compared to CTRL.
 
-::: {.panel-tabset}
+::: {.panel-tabset .white}
 
 #### Set of samples 1
 
@@ -165,7 +165,7 @@ Figure S8 from @Kwon_etal_2026 uses violin plots to plot pseudobulked expression
 
 Given these notes, we would expect to observe expression that is localized to specific regions in the tissue (rather than being expressed diffusely throughout the tissue), and observe higher expression in the SCZ sample than in the CTRL sample. The domains noted in @Kwon_etal_2026 are both white matter domains (denoted by the WM in the domain names). Therefore, we should focus our observations near the innermost oval of the tissue sample.
 
-::: {.panel-tabset}
+::: {.panel-tabset .white}
 
 #### Set of samples 1
 
@@ -215,7 +215,7 @@ myelin basic protein
 
 From these notes, we would expect to observe expression that is localized to specific regions in the tissue (rather than being expressed diffusely throughout the tissue), and observe lower expression in the SCZ sample than in the CTRL sample. The domain noted in @Kwon_etal_2026 is associated with the L4 laminar domain. Therefore, we should focus our observations near a middle oval of the tissue sample.
 
-::: {.panel-tabset}
+::: {.panel-tabset .white}
 
 #### Set of samples 1
 
@@ -252,8 +252,6 @@ parvalbumin
 
 </details>
 
-:::{.emphasis_block}
-
 <details><summary>Why use the `PuBuGn` color palette?</summary>
 
 The `PuBuGn` color palette is an accessible color palette with colors that can be distinguished by those with color vision deficiency. For more information on this topic, consult the [ITN Considerations for Data Visualization course](https://hutchdatascience.org/DataViz_Considerations/05_how_to_improve_viz.html#rule-1-using-accessible-color-palettes).
@@ -269,8 +267,6 @@ colorblindr::cvd_grid(plot = quiltArrangeCX3CR1)
 This package returns our plot showing how it would appear to those with various color vision deficiencies, and we can confirm that in each case the different shades are differentiable. 
 
 </details>
-
-:::
 
 :::{.think_question}
 ::::{.think_question_header}

@@ -134,8 +134,6 @@ This is a 6 X 9 dataframe that provides
   8. `mean_genes_per_spotcell`: average number of genes with non-zero counts per cell for that sample
   9. `max_genes_per_spotcell`: maximum number of genes with non-zero counts per cell for that sample
 
-:::{.emphasis_block}
-
 <details><summary>Verifing that non-zero count genes are being counted</summary>
 
 Which cells have counts of 2 (the minimum number of counts observed in a cell) for the Br1139SCZ sample?
@@ -177,8 +175,6 @@ scz_spatial@counts$Br1139SCZ[gene_names_oi,cell_id_oi]
 And it is -- suggesting that the `summarize_STlist()` function and `spatial_meta` slot are assessing how many genes in each cell have a non-zero count.
 
 </details>
-
-:::
 
 The `distribution_plots()` function can be used to visually summarizes this data using a violin plot. First, we specify we want to visualize the distribution of counts per cell for each sample.
 
@@ -268,7 +264,7 @@ neg_control_probe_summary
 
 We can visualize these summaries a few ways:
 
-:::{.panel-tabset}
+:::{.panel-tabset .white}
 
 ### Bar Graph: cell count
 
@@ -312,7 +308,7 @@ It doesn't look like this will filter out a lot of cells, but it will filter out
 
 What values specifically are we going to use when we filter given how the authors described their filtering?
 
-:::{.panel-tabset}
+:::{.panel-tabset .white}
 
 ### Negative Control Probe
 

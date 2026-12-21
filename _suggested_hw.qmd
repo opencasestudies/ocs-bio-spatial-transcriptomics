@@ -9,7 +9,7 @@ Common Next Steps
 
 Several functions provided by `spatialGE` can be used for downstream analyses further exploring the spatial patterns of expression. Note that many of them require computational resources beyond a personal computer/laptop and are best run with an institutional HPC. 
 
-::: {.panel-tabset}
+::: {.panel-tabset .white}
 
 ## Spatial differential expression
 

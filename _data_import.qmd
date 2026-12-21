@@ -73,7 +73,6 @@ samples <- c(scz_samples, ntc_samples)
 samples
 ```
 
-:::{.emphasis_block}
 <details><summary>What is this code doing?</summary>
 
 1. We set the random seed.
@@ -84,7 +83,6 @@ samples
 1. We make a vector combining those 6 sample IDs.
 
 </details>
-:::
 
 :::{.reproducibility_box}
 ::::{.reproducibility_box_header}
@@ -117,7 +115,6 @@ This `lapply` will loop through the samples vector and fetch the following files
 * `cells.parquet.gz` for spatial coordinates
 * `-cell_feature_matrix.h5` for mRNA counts
 
-:::{.emphasis_block}
 <details><summary>How does `lapply` or "loop"ing work?</summary>
 A function like the `getGEOSuppFiles()` function from the `GEOquery` package accepts inputs and performs specified steps with that input, providing some output following those steps.
 
@@ -184,7 +181,6 @@ If you iterate directly over a named list, the output list from `lapply` will us
 For more explanation and examples of using `lapply`, consider the post @andrews2021 or the [function's documentation](https://stat.ethz.ch/R-manual/R-devel/library/base/html/lapply.html).
 
 </details>
-:::
 
 A regex pattern is used to specify which files to download (there are more available than just these 3 for each sample). 
 
@@ -239,7 +235,6 @@ samples_metadata <- spatial_sample_info %>%
 samples_metadata  
 ```
 
-:::{.emphasis_block}
 <details><summary>What is this code doing?</summary>
 
 1. Rename some column names.
@@ -249,7 +244,6 @@ samples_metadata
 1. Arrange so the rows are in the same order as the `samples` vector.
 
 </details>
-:::
 
 Let's get rid of the other data frames and extra vectors so we don't accidentally use them going forward and to reclaim some memory.
 
@@ -323,7 +317,6 @@ spatial_coords <- lapply(1:nrow(samples_metadata), function(x) decompress_read_p
 names(spatial_coords) <- samples_metadata$DxID
 ```
 
-:::{.emphasis_block}
 <details><summary>What is this code doing?</summary>
 
 1. We define a function that we can call with `lapply` in order to process the parquet files and produce a list to give to spatialGE eventually.
@@ -341,7 +334,6 @@ names(spatial_coords) <- samples_metadata$DxID
 1. We return a data frame with only those 3 columns.
 
 </details>
-:::
 
 <details><summary>What if you don't have the canonical parquet files?</summary>
 
@@ -462,7 +454,6 @@ names(rnacounts_input) <- samples_metadata$DxID
 
 ```
 
-:::{.emphasis_block}
 <details><summary>What is this code doing?</summary>
 
 1. We define a function that we can call with `lapply` in order to process the `.h5` files and produce a list to give to spatialGE eventually.
@@ -483,7 +474,6 @@ names(rnacounts_input) <- samples_metadata$DxID
 1. Finally we store this data frame in our named list for that sample
 
 </details>
-:::
 
 ## Preparing a `spatialGE` object with `STlist`
 
@@ -498,7 +488,6 @@ scz_spatial <- spatialGE::STlist(rnacounts = rnacounts_input,
                                 )
 ```
 
-:::{.emphasis_block}
 <details><summary>Alternative way to import the data using only file paths</summary>
 
 If we tried to read in the data directly following fetching it from GEO, we would get a warning message about not being able to find the coordinates for each sample.
@@ -516,7 +505,6 @@ scz_spatial <- STlist(rnacounts = rnacounts, samples = str_replace(rnacounts, he
 One downside of this approach is that it's using the GEO accession numbers as the sample ID that `spatialGE` is going to use going forward. We would have to change the directory names to have different sample names.
 
 </details>
-:::
 
 We will explore this object (what it contains, how to access it, etc.) in the [Data Exploration](https://www.opencasestudies.org/ocs-bio-spatial-transcriptomics/#data-exploration) section of the case study.
 
