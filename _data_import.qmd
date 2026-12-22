@@ -56,6 +56,12 @@ Recall that both of these (spatial coordinates and mRNA counts data) will be sto
 
 We want to subset 6 samples (3 for each diagnosis) from the larger set of samples so that we still have multiple samples to compare, but aren't working with every possible sample as that would require a lot of memory and storage (as explained in the [What are the data?](https://www.opencasestudies.org/ocs-bio-spatial-transcriptomics/#what-are-the-data) section of the case study).
 
+We will use a `.csv` file with metadata about the samples to select our 6 samples. This file, `spatial_samples.csv`, is [available on the GitHub for this repository](https://github.com/opencasestudies/ocs-bio-spatial-transcriptomics/blob/main/data/raw/spatial_samples.csv). 
+
+<details><summary>File organization recommendations</summary>
+We recommend using a [project-oriented organizational system](https://jhudatascience.org/Reproducibility_in_Cancer_Informatics/organizing-your-project.html) to store your data and analysis files if you follow along with the activities within this case study. This case study uses 3 subdirectories within a `data` directory: `raw`, `imported`, and `wrangled`.
+</details>
+
 ```{r message = FALSE, warning = FALSE}
 set.seed(567)
 spatial_sample_info <- readr::read_csv(here::here("data/raw/spatial_samples.csv"))
